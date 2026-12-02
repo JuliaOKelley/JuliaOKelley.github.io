@@ -1,54 +1,15 @@
 {
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "leads": [
     {
-      "source": "Remote.com",
-      "title": "Remote | Customer Experience Associate | Entry-Level",
-      "url": "https://remote.com/jobs/aisles-abroad-c167gayv/remote-customer-experience-associate-entry-level-j1cffo0q"
-    },
-    {
-      "source": "Remote.com",
-      "title": "VP Customer Experience",
-      "url": "https://remote.com/jobs/fullscript-c1wanw6u/vp-customer-experience-j18w6kfq"
-    },
-    {
-      "source": "Remote.com",
-      "title": "Software Development Engineer - Customer Experience (L1)",
-      "url": "https://remote.com/jobs/zinier-inc-c12szy9x/software-development-engineer-customer-experience-l1-j166mygu"
-    },
-    {
-      "source": "Remote.com",
-      "title": "Customer Experience Specialist",
-      "url": "https://remote.com/jobs/flex-c18w32b3/customer-experience-specialist-j1da0z9t"
-    },
-    {
-      "source": "Remote.com",
-      "title": "Remote Customer Experience Specialist \u2013 Travel",
-      "url": "https://remote.com/jobs/destination-knot-c1c6hwzi/remote-customer-experience-specialist-travel-j14i5xuj"
-    },
-    {
-      "source": "Remote.com",
-      "title": "Revenue Operations Analyst - Customer Experience & Partner Operations",
-      "url": "https://remote.com/jobs/sprinto-c1o8jsbo/revenue-operations-analyst-customer-experience-partner-operations-j10fg7zz"
-    },
-    {
-      "source": "Remote.com",
-      "title": "Customer Experience Manager",
-      "url": "https://remote.com/jobs/happyco-c1rjc3fb/customer-experience-manager-j1h9vw16"
-    },
-    {
-      "source": "Remote.com",
-      "title": "Senior Customer Experience Expert, JR625",
-      "url": "https://remote.com/jobs/eleks-c1btlyfj/senior-customer-experience-expert-jr625-j1zfvtux"
-    },
-    {
-      "source": "Remote.com",
-      "title": "Program Manager, Customer Experience",
-      "url": "https://remote.com/jobs/sprinto-c1o8jsbo/program-manager-customer-experience-j1lcirkb"
+      "source": "Built In",
+      "title": "Senior Director Customer Insights and Analytics (CI&A) LillyDirect",
+      "url": "https://builtin.com/job/senior-director-customer-insights-and-analytics-ci-lillydirect/12623419"
     }
   ],
   "notes": [
     "FlexJobs: The read operation timed out",
-    "DailyRemote: HTTP Error 404: Not Found"
+    "DailyRemote: HTTP Error 404: Not Found",
+    "McCoy Hiring Tracker: The read operation timed out"
   ]
 }
