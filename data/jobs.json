@@ -64,7 +64,7 @@
       "job_board_url": "https://collegeboard.wd1.myworkdayjobs.com/en-US/Careers/job/Director--Customer-Experience-Strategy---Solutions_REQ002737",
       "verification_note": "Official Workday career listing showed Remote - USA and Posted 3 Days Ago when reviewed.",
       "last_checked": "2026-12-08",
-      "status": "Career link reachable",
+      "status": "Career link returned HTTP 429",
       "display_status": "Active"
     },
     {
@@ -160,7 +160,7 @@
       "job_board_url": "https://regeneron.wd1.myworkdayjobs.com/careers/job/remote---united-states/director--global-commercial-planning---strategy--rare-disease-_r49561",
       "verification_note": "Official Workday listing showed Remote - United States and Posted 3 Days Ago when reviewed.",
       "last_checked": "2026-12-08",
-      "status": "Career link reachable",
+      "status": "Career link returned HTTP 429",
       "display_status": "Active"
     },
     {
@@ -211,29 +211,6 @@
       "display_status": "Active"
     },
     {
-      "company": "GitHub",
-      "title": "Sr. Director, Brand Strategy",
-      "location": "United States",
-      "posted": "Recently crawled on official careers site",
-      "posted_date": "2026-08-30",
-      "fit": "Strong brand strategy and executive storytelling match with customer insights, launch storytelling, measurable content paths, and brand operating discipline.",
-      "match_percent": 88,
-      "application_status": "active",
-      "tags": [
-        "Brand Strategy",
-        "Customer Insights",
-        "Executive",
-        "Remote-friendly"
-      ],
-      "salary": "Not listed",
-      "career_url": "https://www.github.careers/careers-home/jobs/5706?lang=en-us",
-      "job_board_url": "https://www.github.careers/careers-home/jobs/5706?lang=en-us",
-      "verification_note": "Official GitHub careers listing was indexed as current when reviewed.",
-      "last_checked": "2026-12-08",
-      "status": "Career link returned HTTP 404; verify before applying",
-      "display_status": "No longer available"
-    },
-    {
       "company": "Amazon",
       "title": "Sr. Program Manager, Alexa Connections",
       "location": "Seattle, WA",
@@ -253,6 +230,29 @@
       "career_url": "https://www.amazon.jobs/en/jobs/10519718/sr-program-manager-alexa-connections",
       "job_board_url": "https://tracker.mccoy.io/postings/amazon%3A10519718",
       "verification_note": "McCoy showed still open, posted Aug 28, 2026, with Amazon career source URL.",
+      "last_checked": "2026-12-08",
+      "status": "Career link reachable",
+      "display_status": "Active"
+    },
+    {
+      "company": "GitHub",
+      "title": "Sr. Director, Brand Strategy",
+      "location": "United States",
+      "posted": "Recently crawled on official careers site",
+      "posted_date": "2026-08-30",
+      "fit": "Strong brand strategy and executive storytelling match with customer insights, launch storytelling, measurable content paths, and brand operating discipline.",
+      "match_percent": 88,
+      "application_status": "active",
+      "tags": [
+        "Brand Strategy",
+        "Customer Insights",
+        "Executive",
+        "Remote-friendly"
+      ],
+      "salary": "Not listed",
+      "career_url": "https://www.github.careers/careers-home/jobs/5706?lang=en-us",
+      "job_board_url": "https://www.github.careers/careers-home/jobs/5706?lang=en-us",
+      "verification_note": "Official GitHub careers listing was indexed as current when reviewed.",
       "last_checked": "2026-12-08",
       "status": "Career link returned HTTP 404; verify before applying",
       "display_status": "No longer available"
